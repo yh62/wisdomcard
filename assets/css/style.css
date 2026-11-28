@@ -84,7 +84,12 @@ main .card figcaption span{ font-size:1.125rem; font-weight:bold; font-style:ita
 /*======= section =======*/
 section{ flex-shrink:0; padding:0.875rem 0; text-align:center; }
 section p{ display:none; font-size:0.8125rem; margin-top:0.4375rem; color:#adb5bd; }
+[data-state="intro"]+section .card-btn{ animation:glow 3.7s ease-in-out infinite; }
 @media screen and (min-width: 1280px){ section p{ display:block; } }
+@keyframes glow{
+    0%,100%{ color:rgba(255,255,255,0.5); text-shadow:none; }
+    50%{ color:rgba(255,255,255,1); text-shadow:0 0 5px rgba(255,255,255,.5), 0 0 12px rgba(255,255,255,.25); }
+}
 
 /*======= footer =======*/
 footer{ flex-shrink:0; padding:1.25rem 0.875rem; font-size:0.875rem; font-style:italic; text-align:center; }
